@@ -1,0 +1,30 @@
+agent-support/pi/git-ai.ts
+  h_ccf8ab871ccace 3,6,111,156-247,251-273,276-277,282-747,753-756,761,765-1012,1026-1028,1048,1050,1053-1064,1066-1077,1079-1084,1087-1096,1098,1101-1131,1145-1146,1149-1150,1152-1153,1163,1167,1172,1176,1179-1180,1183,1191,1194-1200,1211,1213,1227,1237-1240,1243-1250,1253-1265,1274-1275
+  h_ccf8ab871ccace 748-752,757-760,762-764
+tests/fixtures/pi-extension-harness.mjs
+  h_ccf8ab871ccace 1-96
+agent-support/pi/README.md
+  h_ccf8ab871ccace 53
+tests/integration/pi.rs
+  h_ccf8ab871ccace 9-32,263-534
+.github/workflows/test.yml
+  h_ccf8ab871ccace 12,25
+src/mdm/agents/pi.rs
+  h_ccf8ab871ccace 23-29,165-175
+tests/fixtures/pi-hashline-parser.test.mjs
+  h_ccf8ab871ccace 1-231,237-271,275-772,775,779-783,785-786,788-842
+  h_ccf8ab871ccace 232-236,272-274,773-774,776-778,784,787
+tests/integration/repos/test_file.rs
+  h_ccf8ab871ccace 200-202,204-218,224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a55dda8d25c6bc3ea5379ef1d9edd062eb22543",
+  "prompts": {},
+  "humans": {
+    "h_ccf8ab871ccace": {
+      "author": "cwj2001 <74065082+cwj2001@users.noreply.github.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.github/workflows/test.yml
+  h_ccf8ab871ccace 12,25
+agent-support/pi/README.md
+  h_ccf8ab871ccace 53
+agent-support/pi/git-ai.ts
+  h_ccf8ab871ccace 3,6,111,156-244,248-268,271-272,277-940,954-956,976,978,981-992,994-1005,1007-1015,1018-1027,1029-1037,1040-1042,1056-1057,1060-1061,1063-1064,1074,1078,1083,1087,1090-1091,1094,1102,1105-1111,1122,1124,1138,1148-1151,1154,1157-1170,1179-1180
+src/mdm/agents/pi.rs
+  h_ccf8ab871ccace 23-29,165-175
+tests/fixtures/pi-extension-harness.mjs
+  h_ccf8ab871ccace 1-96
+tests/fixtures/pi-hashline-parser.test.mjs
+  h_ccf8ab871ccace 1-743
+tests/integration/pi.rs
+  h_ccf8ab871ccace 9-32,263-534
+tests/integration/repos/test_file.rs
+  h_ccf8ab871ccace 200-202,204-218,224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "33562d9e432804245c5b98b2889bccb8ca4666a4",
+  "prompts": {},
+  "humans": {
+    "h_ccf8ab871ccace": {
+      "author": "cwj2001 <74065082+cwj2001@users.noreply.github.com>"
+    }
+  }
+}

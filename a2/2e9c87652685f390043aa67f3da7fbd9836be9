@@ -1,0 +1,48 @@
+agent-support/pi/README.md
+  h_ccf8ab871ccace 53
+src/mdm/agents/pi.rs
+  h_ccf8ab871ccace 23-29,165-175
+tests/fixtures/pi-extension-harness.mjs
+  h_ccf8ab871ccace 1-58,65-78,81-95
+  h_ccf8ab871ccace 59-64,79-80,96-137
+tests/integration/repos/test_file.rs
+  h_ccf8ab871ccace 200-202,204-218,224
+.github/workflows/test.yml
+  h_ccf8ab871ccace 12,25
+tests/fixtures/pi-hashline-parser.test.mjs
+  h_ccf8ab871ccace 1-84,142-196,198-204,238-241,264-361,374-655
+  h_ccf8ab871ccace 85-141,197,205-237,242-263,362-373,656-904
+agent-support/pi/git-ai.ts
+  h_ccf8ab871ccace 3,6,113,159-174,176-178,180-245,250-252,256,267-292,311-342,347,371-372,376-487,489-494,497-500,504,512,549,552-743,753-755,768,776-782,793-795,817,819-820,822-826,829-830,832,835-841,846-862,923,953,956,1004,1014-1017,1020,1023,1032-1033
+  s_a82cc4fa301e93::t_74915b82ac12c4 106,175,179,249,259-260,265,293-310,343-346,348-370,373-375,488,495-496,501-503,505-511,513-548,550-551,792,818,821,833,863,866-867,876,888,901-902,983,998
+  s_a82cc4fa301e93::t_0829bf5a48591f 864-865
+  s_a82cc4fa301e93::t_6a59d385233f20 868-870,873-875
+  s_a82cc4fa301e93::t_6751236feae86e 877-879,885-887
+  s_a82cc4fa301e93::t_cfe05800f7cabe 889-891
+  s_a82cc4fa301e93::t_95c0a861b81d59 995-997
+  h_ccf8ab871ccace 96,114,246-248,266,783-785,787,790,796-802,805-806,808,811-816,827-828,831,834,871-872,880-884,905-906,908-909,919,928,932,935-936,939,947,950-952,954-955,967,969,993-994,999-1003,1007,1010-1013,1018-1019,1021-1022
+tests/integration/pi.rs
+  h_ccf8ab871ccace 9-32,263-328,333-372,378-382,384-475,491-498,500-559
+  h_ccf8ab871ccace 329-332,373-377,383,476-490,499,560-593
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a22e9c87652685f390043aa67f3da7fbd9836be9",
+  "prompts": {},
+  "humans": {
+    "h_ccf8ab871ccace": {
+      "author": "cwj2001 <74065082+cwj2001@users.noreply.github.com>"
+    }
+  },
+  "sessions": {
+    "s_a82cc4fa301e93": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23a0d-ed82-7478-9db7-1e533c978998",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "cwj2001 <74065082+cwj2001@users.noreply.github.com>"
+    }
+  }
+}
