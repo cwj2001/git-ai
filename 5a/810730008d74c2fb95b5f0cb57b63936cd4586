@@ -1,0 +1,25 @@
+src/commands/checkpoint_agent/presets/antigravity.rs
+  s_9a20989a1e9a59::t_5f22975e47f41b 440-443
+  s_9a20989a1e9a59::t_d397741a3ddd70 9,66-71,425,435-436
+  s_9a20989a1e9a59::t_4e26c06e6a1677 303
+src/mdm/agents/antigravity.rs
+  s_9a20989a1e9a59::t_955a89ca3f7a34 34-50,53,62-69,150,234-239,274-275,368,507-510,514-521,536-538,541
+  s_9a20989a1e9a59::t_53df7154802f9e 539-540,542-554,556,558
+  s_9a20989a1e9a59::t_7ba504d982dacc 555,557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a810730008d74c2fb95b5f0cb57b63936cd4586",
+  "prompts": {},
+  "sessions": {
+    "s_9a20989a1e9a59": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1cedd2d5-9d75-4cb4-932c-c84d3fc51ac7",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
