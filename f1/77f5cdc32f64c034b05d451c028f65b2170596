@@ -1,0 +1,20 @@
+docs/antigravity.md
+  h_b23a6a8439c0dd 1-48
+src/mdm/agents/antigravity.rs
+  h_b23a6a8439c0dd 1-1329
+src/mdm/agents/gemini.rs
+  h_b23a6a8439c0dd 311-332,335-340,350,369-386,1093-1120
+src/mdm/agents/mod.rs
+  h_b23a6a8439c0dd 2,20,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f177f5cdc32f64c034b05d451c028f65b2170596",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
