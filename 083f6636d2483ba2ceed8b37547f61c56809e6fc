@@ -1,0 +1,38 @@
+src/authorship/attribution_recovery.rs
+  h_b23a6a8439c0dd 40,53,66,79,153-159
+src/commands/checkpoint_agent/bash_tool.rs
+  h_b23a6a8439c0dd 326-334,407
+src/commands/checkpoint_agent/presets/antigravity.rs
+  h_b23a6a8439c0dd 1-722
+src/commands/checkpoint_agent/presets/mod.rs
+  h_b23a6a8439c0dd 6,119,138,156-158,165
+src/commands/git_ai_handlers.rs
+  h_b23a6a8439c0dd 70-72,330,411-420,422,429-430,435,441,446,449,451-453,458,461-463,469-528,544,552-562,578,592,599,624,646,657,675-679,689,693,698,700-704
+src/mdm/utils.rs
+  h_b23a6a8439c0dd 461-478,694-695,697-699,702-707
+src/streams/agent.rs
+  h_b23a6a8439c0dd 186,208
+src/streams/agents/antigravity.rs
+  h_b23a6a8439c0dd 1-245
+src/streams/agents/gemini.rs
+  h_b23a6a8439c0dd 8,120-127,157
+src/streams/agents/mod.rs
+  h_b23a6a8439c0dd 2,17
+src/streams/model_extraction.rs
+  h_b23a6a8439c0dd 29,117-146,2031-2060
+src/streams/sweep.rs
+  h_b23a6a8439c0dd 38,57,76
+src/streams/types.rs
+  h_b23a6a8439c0dd 70-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "083f6636d2483ba2ceed8b37547f61c56809e6fc",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
