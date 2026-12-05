@@ -1,0 +1,22 @@
+tests/fixtures/antigravity-session-simple.jsonl
+  h_b23a6a8439c0dd 1-3
+tests/integration/antigravity.rs
+  h_b23a6a8439c0dd 1-796
+tests/integration/main.rs
+  h_b23a6a8439c0dd 16
+tests/integration/repos/test_file.rs
+  h_b23a6a8439c0dd 18
+tests/integration/repos/test_repo.rs
+  h_b23a6a8439c0dd 1086,3137-3138,3194-3195,3224-3232,3238,3251-3252,3257,3270-3282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b58be896420da121687b072bc01d8fd29df89ef",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
