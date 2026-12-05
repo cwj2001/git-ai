@@ -1,0 +1,24 @@
+Cargo.toml
+  h_ccf8ab871ccace 49
+src/authorship/ignore.rs
+  h_ccf8ab871ccace 109,202,214-223
+src/commands/checkpoint_agent/orchestrator.rs
+  h_ccf8ab871ccace 44-54,71-72,74-121,124,127-208,210,214-224,226-246,248-250,252,255-283,285-287,289,291-307,316-442,445,447,461,465,469,474,477-484,495-507,524,528,534,537,540-552,555,630-631,633,643,650-660,665-675,680-684,703-704,727-728,740-741,753,834,850,933,951-1111
+src/commands/git_ai_handlers.rs
+  h_ccf8ab871ccace 483,485-496,502-506,510,514-515,530-538,541-548,580-581,584,597-600,603-610,619-621,625-627,632-635
+src/git/repository.rs
+  h_ccf8ab871ccace 1304-1307
+src/git/test_utils.rs
+  h_ccf8ab871ccace 21-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74c623d7840881d01f1b962ea70fd25ec89aee9e",
+  "prompts": {},
+  "humans": {
+    "h_ccf8ab871ccace": {
+      "author": "cwj2001 <74065082+cwj2001@users.noreply.github.com>"
+    }
+  }
+}
