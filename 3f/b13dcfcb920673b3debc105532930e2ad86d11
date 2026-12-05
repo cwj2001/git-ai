@@ -1,0 +1,45 @@
+src/streams/types.rs
+  s_9a20989a1e9a59::t_181bcca48c8479 114-127
+  s_f67cf96cd2492d::t_2b63bcee41513c 128
+src/streams/agents/antigravity.rs
+  s_9a20989a1e9a59::t_bb820be9f67901 77-90,258-303
+tests/integration/antigravity.rs
+  s_9a20989a1e9a59::t_6b2dcb74b851b3 737-920,922
+  s_9a20989a1e9a59::t_bcf927065097ba 921
+src/streams/model_extraction.rs
+  s_9a20989a1e9a59::t_082ed794c79ac9 117-119,121-130,132-181,183,2115-2162
+src/config.rs
+  s_9a20989a1e9a59::t_e324322c3e5cdb 436-440
+src/mdm/agents/antigravity.rs
+  s_9a20989a1e9a59::t_bf3a9fda0e5f1e 220,224-251,257,265,689,691-708,1416-1417
+  s_9a20989a1e9a59::t_16186d6f444803 221-223,1314-1367
+src/commands/checkpoint_agent/presets/antigravity.rs
+  s_9a20989a1e9a59::t_84ddf223c2872d 65-81,83-95,97,101-102,108,117,128-129,131-135,141-150,189,286,290-299,302-308,326
+  s_9a20989a1e9a59::t_d742c7eead2542 748-849
+docs/antigravity.md
+  s_9a20989a1e9a59::t_5be8a280937579 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3fb13dcfcb920673b3debc105532930e2ad86d11",
+  "prompts": {},
+  "sessions": {
+    "s_9a20989a1e9a59": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1cedd2d5-9d75-4cb4-932c-c84d3fc51ac7",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    },
+    "s_f67cf96cd2492d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "37f453b1-a26b-48e3-80ab-04f183338752",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
