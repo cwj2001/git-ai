@@ -1,0 +1,21 @@
+src/mdm/agents/antigravity.rs
+  s_9a20989a1e9a59::t_cdf87bd8a61c74 387,389,392,398-408,411,482-489,527-533,542-544
+tests/integration/antigravity.rs
+  s_9a20989a1e9a59::t_b8ebf4f91c038f 574-639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d264363b446cbbe1700546a83dbe514ea9470f34",
+  "prompts": {},
+  "sessions": {
+    "s_9a20989a1e9a59": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "1cedd2d5-9d75-4cb4-932c-c84d3fc51ac7",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
