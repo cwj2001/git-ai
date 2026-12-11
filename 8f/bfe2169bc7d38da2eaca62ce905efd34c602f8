@@ -1,0 +1,25 @@
+src/daemon/ref_cursor.rs
+  s_5be2e37878ea36::t_18e69a68476fa9 2932,2938-2939,2943,6997-7063
+  s_5be2e37878ea36::t_a58b2af05b52f2 160-164,2456,2933-2937
+docs/untraced-commit-fixup-spec.md
+  s_5be2e37878ea36::t_678ddf6482eaaa 15,30,32-33,160-165
+tests/integration/untraced_commit_fixup.rs
+  s_5be2e37878ea36::t_a781460b0201be 181-257,259-260,263
+  s_5be2e37878ea36::t_ec8e9761e87448 258,261-262,264-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8fbfe2169bc7d38da2eaca62ce905efd34c602f8",
+  "prompts": {},
+  "sessions": {
+    "s_5be2e37878ea36": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db3ceb1b-4794-4467-990b-a3d0bdbd88f5",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": null
+    }
+  }
+}
