@@ -1,0 +1,21 @@
+src/mdm/agents/pi.rs
+  s_5be2e37878ea36::t_fea87eb00c5ba7 474-475,495-496
+  s_5be2e37878ea36::t_7319932a1b4ff4 27-102,115-116,125-139,143-144,153-155,159,161-164,168-172,180,182-185,188-191,252-473,476-494,497-501
+  s_5be2e37878ea36::t_2378d068acde13 502-513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d334079b8f4bda215734268c323c25fce41c7b78",
+  "prompts": {},
+  "sessions": {
+    "s_5be2e37878ea36": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db3ceb1b-4794-4467-990b-a3d0bdbd88f5",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
