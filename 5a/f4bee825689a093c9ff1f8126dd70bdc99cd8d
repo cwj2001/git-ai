@@ -1,0 +1,19 @@
+src/daemon/ref_cursor.rs
+  s_5be2e37878ea36::t_18e69a68476fa9 160-162,166-170,2461-2462,2938-2944,2948,7002-7068
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5af4bee825689a093c9ff1f8126dd70bdc99cd8d",
+  "prompts": {},
+  "sessions": {
+    "s_5be2e37878ea36": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "db3ceb1b-4794-4467-990b-a3d0bdbd88f5",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
